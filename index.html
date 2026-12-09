@@ -1,0 +1,76 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Delivery - 2D Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>🔇 SILENT DELIVERY</h1>
+            <p>Deliver the package without triggering sound sensors!</p>
+        </header>
+
+        <div class="hud">
+            <div class="hud-item">
+                <span>LEVEL</span>
+                <strong id="level">01</strong>
+            </div>
+
+            <div class="hud-item">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="hud-item">
+                <span>TIME</span>
+                <strong id="timer">120</strong>
+            </div>
+
+            <div class="hud-item">
+                <span>NOISE</span>
+                <strong id="noiseText">0%</strong>
+            </div>
+
+            <div class="hud-item">
+                <span>PACKAGE</span>
+                <strong id="packageStatus">NOT PICKED</strong>
+            </div>
+        </div>
+
+        <div class="noise-container">
+            <div class="noise-label">Noise Level</div>
+            <div class="noise-bar">
+                <div id="noiseBar"></div>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="900" height="540"></canvas>
+
+            <div id="gameMessage" class="game-message">
+                <h2 id="messageTitle">SILENT DELIVERY</h2>
+                <p id="messageText">
+                    Deliver the package without being detected.
+                </p>
+                <button id="startBtn">START GAME</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <p><b>Controls:</b></p>
+            <p>⬆️ ⬇️ ⬅️ ➡️ : Move Player</p>
+            <p>E : Pick Up / Deliver Package</p>
+            <p>SHIFT : Move Slowly</p>
+            <p>R : Restart Game</p>
+        </div>
+
+        <button id="restartBtn">RESTART GAME</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
